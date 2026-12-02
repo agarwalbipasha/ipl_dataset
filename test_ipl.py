@@ -52,6 +52,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 1,
                 "batting_team": "Mumbai Indians",
+                "bowling_team": "Rising Pune Supergiant",
                 "batsman": "JJ Bumrah",
                 "bowler": "TS Mills",
                 "total_runs": 1,
@@ -65,6 +66,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 1,
                 "batting_team": "Mumbai Indians",
+                "bowling_team": "Rising Pune Supergiant",
                 "batsman": "SL Malinga",
                 "bowler": "A Choudhary",
                 "total_runs": 4,
@@ -78,6 +80,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 1,
                 "batting_team": "Mumbai Indians",
+                "bowling_team": "Rising Pune Supergiant",
                 "batsman": "JJ Bumrah",
                 "bowler": "TS Mills",
                 "total_runs": 2,
@@ -91,6 +94,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 2,
                 "batting_team": "Kolkata Knight Riders",
+                "bowling_team": "Gujarat Lions",
                 "batsman": "SP Narine",
                 "bowler": "YS Chahal",
                 "total_runs": 0,
@@ -104,6 +108,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 2,
                 "batting_team": "Kolkata Knight Riders",
+                "bowling_team": "Gujarat Lions",
                 "batsman": "AD Russell",
                 "bowler": "S Aravind",
                 "total_runs": 6,
@@ -117,6 +122,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 2,
                 "batting_team": "Kolkata Knight Riders",
+                "bowling_team": "Gujarat Lions",
                 "batsman": "SP Narine",
                 "bowler": "SR Watson",
                 "total_runs": 1,
@@ -130,6 +136,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 3,
                 "batting_team": "Royal Challengers Bangalore",
+                "bowling_team": "Sunrisers Hyderabad",
                 "batsman": "YS Chahal",
                 "bowler": "TS Mills",
                 "total_runs": 1,
@@ -143,6 +150,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 3,
                 "batting_team": "Royal Challengers Bangalore",
+                "bowling_team": "Sunrisers Hyderabad",
                 "batsman": "SR Watson",
                 "bowler": "A Choudhary",
                 "total_runs": 4,
@@ -156,6 +164,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 3,
                 "batting_team": "Royal Challengers Bangalore",
+                "bowling_team": "Sunrisers Hyderabad",
                 "batsman": "YS Chahal",
                 "bowler": "A Choudhary",
                 "total_runs": 2,
@@ -169,6 +178,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 4,
                 "batting_team": "Gujarat Lions",
+                "bowling_team": "Kolkata Knight Riders",
                 "batsman": "P Kumar",
                 "bowler": "S Aravind",
                 "total_runs": 1,
@@ -182,6 +192,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 4,
                 "batting_team": "Gujarat Lions",
+                "bowling_team": "Kolkata Knight Riders",
                 "batsman": "DJ Bravo",
                 "bowler": "TS Mills",
                 "total_runs": 2,
@@ -195,6 +206,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 4,
                 "batting_team": "Gujarat Lions",
+                "bowling_team": "Kolkata Knight Riders",
                 "batsman": "P Kumar",
                 "bowler": "TS Mills",
                 "total_runs": 3,
@@ -208,6 +220,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 5,
                 "batting_team": "Sunrisers Hyderabad",
+                "bowling_team": "Royal Challengers Bangalore",
                 "batsman": "B Kumar",
                 "bowler": "A Choudhary",
                 "total_runs": 0,
@@ -221,6 +234,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 5,
                 "batting_team": "Sunrisers Hyderabad",
+                "bowling_team": "Royal Challengers Bangalore",
                 "batsman": "Rashid Khan",
                 "bowler": "S Aravind",
                 "total_runs": 2,
@@ -234,6 +248,7 @@ class TestIPL(unittest.TestCase):
             {
                 "match_id": 5,
                 "batting_team": "Sunrisers Hyderabad",
+                "bowling_team": "Royal Challengers Bangalore",
                 "batsman": "B Kumar",
                 "bowler": "YS Chahal",
                 "total_runs": 1,
@@ -306,8 +321,8 @@ class TestIPL(unittest.TestCase):
             extra_runs(lambda: self.deliveries, lambda: self.matches),
             (
                 [
-                    "Royal Challengers Bangalore",
-                    "Gujarat Lions",
+                    "Sunrisers Hyderabad",
+                    "Kolkata Knight Riders",
                 ],
                 [3, 1],
             ),
