@@ -16,7 +16,7 @@ def calculate(deliveries, matches):
 
     for delivery in deliveries():
         if delivery["match_id"] in id_2016:
-            team_name = delivery["batting_team"]
+            team_name = delivery["bowling_team"]
             extra_runs = int(delivery["extra_runs"])
             if team_name in result:
                 result[team_name] += extra_runs
