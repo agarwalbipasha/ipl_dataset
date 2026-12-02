@@ -16,6 +16,8 @@ def calculate(data):
         else:
             result[team] += runs
 
+    result = dict(sorted(result.items(), key=lambda item: item[1], reverse=True))
+
     team_names = result.keys()
     total_runs = result.values()
     # print(team_names, total_runs)

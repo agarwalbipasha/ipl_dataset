@@ -22,6 +22,8 @@ def calculate(data, umpires):
             else:
                 result[country] += 1
 
+    result = dict(sorted(result.items(), key=lambda item: item[1], reverse=True))
+
     country_names = result.keys()
     country_count = result.values()
     return country_names, country_count

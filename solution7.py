@@ -22,6 +22,9 @@ def calculate(deliveries, matches):
                 result[team_name] += extra_runs
             else:
                 result[team_name] = extra_runs
+
+    result = dict(sorted(result.items(), key=lambda item: item[1], reverse=True))
+
     team_names = result.keys()
     extra_runs = result.values()
     # print(team_names, extra_runs)
