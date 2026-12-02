@@ -30,10 +30,32 @@ def plot(match):
     years = match.keys()
     teams = sorted({team for season_data in match.values() for team in season_data})
     bottom_heights = [0] * len(years)
+    team_colors = {
+        "Chennai Super Kings": "#FDB913",
+        "Mumbai Indians": "#004BA0",
+        "Royal Challengers Bangalore": "#EC1C24",
+        "Kolkata Knight Riders": "#3A225D",
+        "Sunrisers Hyderabad": "#F26522",
+        "Deccan Chargers": "#0078BC",
+        "Rajasthan Royals": "#EA1A85",
+        "Gujarat Lions": "#1C1C1C",
+        "Delhi Daredevils": "#C8102E",
+        "Kings XI Punjab": "#ED1B24",
+        "Kochi Tuskers Kerala": "#F36F21",
+        "Pune Warriors": "#6CACE4",
+        "Rising Pune Supergiant": "#702F8A",
+        "Rising Pune Supergiants": "#702F8A",
+    }
     plt.figure(figsize=(12, 7))
     for team in teams:
         team_wins = [match[year].get(team, 0) for year in years]
-        plt.bar(years, team_wins, bottom=bottom_heights, label=team)
+        plt.bar(
+            years,
+            team_wins,
+            bottom=bottom_heights,
+            label=team,
+            color=team_colors.get(team, 0),
+        )
         bottom_heights = [
             current + added for current, added in zip(bottom_heights, team_wins)
         ]
